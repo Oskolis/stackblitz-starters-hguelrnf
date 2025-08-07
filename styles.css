@@ -1,0 +1,42 @@
+
+.style-1 {list-style-type: '\2705';}
+.style-2 {list-style-type: '\1F976';}
+.style-3 {list-style-type: '\1F608';}
+.style-4 {list-style-type: '\1F47D';}
+.style-5 {list-style-type: '\2764';}
+.style-6 {list-style-type: '\2764';}
+img {
+  border-radius: 20px;
+  max-width: 200%; /* Адаптивность */
+}
+
+/* Стили для темной темы */
+body.dark-theme {
+  background-color: #121212;
+  color: #eee;
+}
+
+button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  margin: 10px;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+/* Базовые стили для светлой темы */
+body {
+  background-color: #fff;
+  color: #333;
+  transition: background-color 0.3s, color 0.3s;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
